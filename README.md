@@ -84,7 +84,7 @@
   <blockquote>
     <ul>
       <!-- 🔴 CHANGE THIS: Update Research Topic and CP links -->
-      <li><b>Design of a High-Efficiency E-Shaped Inset-Fed Microstrip Patch Antenna for 37 GHz 5G mmWave Applications</b>: <a href="https://ieeexplore.ieee.org/document/11824704"> </li>
+      <li><b>Design of a High-Efficiency E-Shaped Inset-Fed Microstrip Patch Antenna for 37 GHz 5G mmWave Applications</b>: <a href="https://ieeexplore.ieee.org/document/11824704"> Paper Link </a> </li>
       <li><b>Competitive Programming</b>: Solved problems on LeetCode <a href="https://leetcode.com/u/sadman37/">View Profile</a>.</li>
     </ul>
   </blockquote>
