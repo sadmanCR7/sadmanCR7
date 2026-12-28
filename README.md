@@ -73,6 +73,7 @@
   <blockquote>
     <ul>
       <li><b><a href="https://github.com/sadmanCR7/Aeropulse-Flight-Booking-Management-System">Aeropulse: A Flight Booking and Management System</a></b>: Built using <code>Django</code>, <code>JavaScript</code>, <code>HTML</code>, and <code>CSS</code>.</li>
+      <li><b><a href="https://annexlink.onrender.com/">Annexlink: Peer-to-peer service marketplace for BUP students</a></b>:AnnexLink is a web platform designed to connect university students who want to offer or request services within their campus community.</li>
       <li><b><a href="https://portfolio-sadmansakib.vercel.app/">Portfolio Website</a></b>: Showcases modern responsive design principles.</li>
     </ul>
   </blockquote>
@@ -83,7 +84,7 @@
   <blockquote>
     <ul>
       <!-- 🔴 CHANGE THIS: Update Research Topic and CP links -->
-      <!-- <li><b>[RESEARCH_TOPIC]</b>: Currently exploring this topic as part of my ICE curriculum.</li> -->
+      <li><b>Design of a High-Efficiency E-Shaped Inset-Fed Microstrip Patch Antenna for 37 GHz 5G mmWave Applications</b>: <a href="https://ieeexplore.ieee.org/document/11824704"> </li>
       <li><b>Competitive Programming</b>: Solved problems on LeetCode <a href="https://leetcode.com/u/sadman37/">View Profile</a>.</li>
     </ul>
   </blockquote>
